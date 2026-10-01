@@ -1,3 +1,6 @@
 # Ayres_Amanda
 Amanda's coursework for BIOL4110
 Amanda Ayres
+
+link to worksheet 1
+https://github.com/BIOL4110/Ayres_Amanda/blob/main/worksheet_a01%20(2).ipynb
