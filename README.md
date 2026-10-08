@@ -6,4 +6,4 @@ link to worksheet 1
 https://github.com/BIOL4110/Ayres_Amanda/blob/main/worksheet_a01%20(2).ipynb
 
 link to worksheet 2
-https://github.com/BIOL4110/Ayres_Amanda/blob/main/worksheet2_AmandaAyres
+(https://github.com/BIOL4110/Ayres_Amanda/blob/main/worksheet_2_ayresamanda.ipynb)
