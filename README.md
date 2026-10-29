@@ -9,5 +9,5 @@ link to worksheet 2
 https://github.com/BIOL4110/Ayres_Amanda/blob/main/worksheet_2_ayresamanda.ipynb 
 
 link to worksheet 3
-https://github.com/BIOL4110/Ayres_Amanda/blob/main/worksheet3_ayres.ipynb 
+https://github.com/BIOL4110/Ayres_Amanda/blob/main/worksheet3_ayres.ipynb
 
