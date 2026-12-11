@@ -16,3 +16,6 @@ https://github.com/BIOL4110/Ayres_Amanda/blob/main/worksheet_a04.ipynb
 
 Link to worksheet 5: 
 https://github.com/BIOL4110/Ayres_Amanda/blob/main/worksheet_05_AA.ipynb
+
+Link to End-of-Year-Course Reflection: 
+https://github.com/BIOL4110/Ayres_Amanda/blob/main/reflection_ayresamanda.md
